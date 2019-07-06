@@ -2,7 +2,7 @@ This guide will get you familiar with tModLoader modding and will help you make 
 
 Please read and follow [Basic Prerequisites](https://github.com/tModLoader/tModLoader/wiki/Basic-Prerequisites) first so you have access to a capable text editor.
 
-## Your First Mod
+# Your First Mod
 To start, we will make a very simple mod to get you familiar with how mods are created for tModLoader. To begin, please visit the [Mod Skeleton Generator](http://javid.ddns.net/tModLoader/generator/ModSkeletonGenerator.html) and fill out the input boxes. We will be using `TutorialMod` in this tutorial.
 
 **If you are on 0.11 or higher**, you can do this in game by visiting the `Mod Sources->Create Mod menu`. This generator does not include an example sword item, so you may want to copy that file from the online mod skeleton generator results.
@@ -17,7 +17,7 @@ Next, we will take the directory contained within the `.zip` file we just downlo
 
 ![](http://i.imgur.com/0zH7w65.png)
 
-You should now have a `~/.local/share/Terraria/ModLoader/Mod\ Sources/TutorialMod/` folder. 
+Directory `~/.local/share/Terraria/ModLoader/Mod\ Sources/TutorialMod/` is expected. 
 
 ### Mod Skeleton Contents
 The Skeleton contains 7 files. Here is an explanation of each:    
