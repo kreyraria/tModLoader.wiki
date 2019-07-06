@@ -5,7 +5,7 @@ Please read and follow [Basic Prerequisites](https://github.com/tModLoader/tModL
 # Your First Mod
 To start, we will make a very simple mod to get you familiar with how mods are created for tModLoader. To begin, visit the [Mod Skeleton Generator](http://javid.ddns.net/tModLoader/generator/ModSkeletonGenerator.html) and fill out the input boxes. 
 
-**If you are on 0.11 or higher**, you can do this in-game by visiting the `Mod Sources->Create Mod menu`. Note that in-game generator does NOT include en example sword idem.
+**If you are on 0.11 or higher**, you can do this in-game by visiting the `Mod Sources->Create Mod menu`. Note that in-game generator does NOT include en example sword item.
 
 ![](https://i.imgur.com/YQAI8N7.png)
 
