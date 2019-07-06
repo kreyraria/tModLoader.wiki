@@ -3,23 +3,19 @@ This guide will get you familiar with tModLoader modding and will help you make 
 Please read and follow [Basic Prerequisites](https://github.com/tModLoader/tModLoader/wiki/Basic-Prerequisites) first so you have access to a capable text editor.
 
 # Your First Mod
-To start, we will make a very simple mod to get you familiar with how mods are created for tModLoader. To begin, please visit the [Mod Skeleton Generator](http://javid.ddns.net/tModLoader/generator/ModSkeletonGenerator.html) and fill out the input boxes. 
+To start, we will make a very simple mod to get you familiar with how mods are created for tModLoader. To begin, visit the [Mod Skeleton Generator](http://javid.ddns.net/tModLoader/generator/ModSkeletonGenerator.html) and fill out the input boxes. 
 
-We will be using `TutorialMod` name in this tutorial.
-
-**If you are on 0.11 or higher**, you can do this in game by visiting the `Mod Sources->Create Mod menu`. This generator does not include an example sword item, so you may want to copy that file from the online mod skeleton generator results.
+**If you are on 0.11 or higher**, you can do this in-game by visiting the `Mod Sources->Create Mod menu`. Note that in-game generator does NOT include en example sword idem.
 
 ![](https://i.imgur.com/YQAI8N7.png)
 
-Click the `Generate Mod Skeleton` button and you should see a `.zip` file download. 
+Click the `Generate Mod Skeleton` button and you should see a `TutorialMod.zip` file download. 
 
-Next, open up `~/.local/share/Terraria/ModLoader/Mod\ Sources`. Make a `Mod Sources` directory if it doesn't exists. 
-
-Next, we will take the directory contained within the `.zip` file we just downloaded and place it in the `Mod Sources` folder.
+Next, we will extract the directory contained within the `TutorialMod.zip` archive we just downloaded and place it in the `Mod Sources` directory.
 
 ![](http://i.imgur.com/0zH7w65.png)
 
-Directory `~/.local/share/Terraria/ModLoader/Mod\ Sources/TutorialMod/` is expected. 
+Directory `~/.local/share/Terraria/ModLoader/Mod\ Sources/TutorialMod/` with mod files is expected. 
 
 ### Mod Skeleton Contents
 The Skeleton contains 7 files. Here is an explanation of each:    
