@@ -13,8 +13,6 @@ Click the `Generate Mod Skeleton` button and you should see a `TutorialMod.zip` 
 
 Extract the content of `TutorialMod.zip` archive into a new directory in `~/.local/share/Terraria/ModLoader/Mod\ Sources/`.
 
-![](http://i.imgur.com/0zH7w65.png)
-
 ### Mod Skeleton Contents
 The Skeleton contains 7 files. Here is an explanation of each:    
 1. **[ModName].cs** - This is the `Mod` class. It is the central file to any mod. One and only one `Mod` class can exist in every mod. For simple mods this file will be very sparse, but in this class various global things can happen such as modifying music.     
