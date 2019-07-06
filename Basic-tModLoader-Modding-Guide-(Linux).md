@@ -1,17 +1,20 @@
-This guide will get you familiar with tModLoader modding and will help you make your first mod. Please read and follow [Basic Prerequisites](https://github.com/tModLoader/tModLoader/wiki/Basic-Prerequisites) first so you have access to a capable text editor.
+This guide will get you familiar with tModLoader modding and will help you make your first mod. 
+
+Please read and follow [Basic Prerequisites](https://github.com/tModLoader/tModLoader/wiki/Basic-Prerequisites) first so you have access to a capable text editor.
 
 # Your First Mod
-To start, we will make a very simple mod to get you familiar with how mods are created for tModLoader. To begin, please visit the [Mod Skeleton Generator](http://javid.ddns.net/tModLoader/generator/ModSkeletonGenerator.html) and fill out the input boxes. I suggest TutorialMod, Tutorial Mod, TutorialSword, and NewbieModder. 
+To start, we will make a very simple mod to get you familiar with how mods are created for tModLoader. To begin, please visit the [Mod Skeleton Generator](http://javid.ddns.net/tModLoader/generator/ModSkeletonGenerator.html) and fill out the input boxes (TutorialMod, Tutorial Mod, TutorialSword, and NewbieModder is suggested).
 
 If you are on 0.11 or higher, you can do this in game by visiting the Mod Sources->Create Mod menu. This generator does not include an example sword item, so you may want to copy that file from the online mod skeleton generator results. 
 
 ![](https://i.imgur.com/YQAI8N7.png)
 
-Click the `Generate Mod Skeleton` button and you should see a .zip file download. Next, open up `~/.local/share/Terraria/ModLoader/Mod\ Sources`. If you do not have the Mod Sources folder, make a folder of that name. Next, we will take the folder contained within the .zip file we just downloaded and place it in the Mod Sources folder.
+Click the `Generate Mod Skeleton` button and you should see a .zip file download. Next, open up `~/.local/share/Terraria/ModLoader/Mod\ Sources`. Make a `Mod Sources` directory if it doesn't exists. 
+Next, we will take the directory contained within the .zip file we just downloaded and place it in the Mod Sources folder.
 
 ![](http://i.imgur.com/0zH7w65.png)
 
-You should now have a `~/.local/share/Terraria/ModLoader/Mod\ Sources/TutorialMod/` folder. If you end up with a `~/.local/share/Terraria/ModLoader/Mod\ Sources/TutorialMod/` folder, you did it wrong. Make sure to move the folder. If you use an unzipping program to unzip, you might end up with duplicate folders.    
+You should now have a `~/.local/share/Terraria/ModLoader/Mod\ Sources/TutorialMod/` folder. 
 
 ### Mod Skeleton Contents
 The Skeleton contains 7 files. Here is an explanation of each:    
