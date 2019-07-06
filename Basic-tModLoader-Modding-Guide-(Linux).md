@@ -2,11 +2,6 @@ This guide will get you familiar with tModLoader modding and will help you make 
 
 Please read and follow [Basic Prerequisites](https://github.com/tModLoader/tModLoader/wiki/Basic-Prerequisites) first so you have access to a capable text editor.
 
-`Developer Mode` needs to be enabled for this tutorial (enabled in-game menu).
-
-`Mono 5.20+` with `.NET 4.5 Reference Assemblies` is required to build mods.
-- Debian Buster GNU/Linux `apt install mono-complete` (06.07.2019)
-
 # Your First Mod
 To start, we will make a very simple mod to get you familiar with how mods are created for tModLoader. To begin, visit the [Mod Skeleton Generator](http://javid.ddns.net/tModLoader/generator/ModSkeletonGenerator.html) and fill out the input boxes. 
 
