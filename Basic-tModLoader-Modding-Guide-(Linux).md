@@ -2,7 +2,7 @@ This guide will get you familiar with tModLoader modding and will help you make 
 
 Please read and follow [Basic Prerequisites](https://github.com/tModLoader/tModLoader/wiki/Basic-Prerequisites) first so you have access to a capable text editor.
 
-Developer Mode needs to be enabled for this tutorial (enabled in-game menu).
+`Developer Mode` needs to be enabled for this tutorial (enabled in-game menu).
 
 `Mono 5.20+` with `.NET 4.5 Reference Assemblies` is required to build mods.
 - Debian Buster GNU/Linux `apt install mono-complete` (06.07.2019)
