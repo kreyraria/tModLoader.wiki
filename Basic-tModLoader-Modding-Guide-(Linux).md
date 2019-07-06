@@ -11,11 +11,9 @@ To start, we will make a very simple mod to get you familiar with how mods are c
 
 Click the `Generate Mod Skeleton` button and you should see a `TutorialMod.zip` file download. 
 
-Next, we will extract the directory contained within the `TutorialMod.zip` archive we just downloaded and place it in the `Mod Sources` directory.
+Extract the content of `TutorialMod.zip` archive into a new directory in `~/.local/share/Terraria/ModLoader/Mod\ Sources/`.
 
 ![](http://i.imgur.com/0zH7w65.png)
-
-Directory `~/.local/share/Terraria/ModLoader/Mod\ Sources/TutorialMod/` with mod files is expected. 
 
 ### Mod Skeleton Contents
 The Skeleton contains 7 files. Here is an explanation of each:    
