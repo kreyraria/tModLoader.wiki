@@ -7,11 +7,11 @@ If you are on 0.11 or higher, you can do this in game by visiting the Mod Source
 
 ![](https://i.imgur.com/YQAI8N7.png)
 
-Click the `Generate Mod Skeleton` button and you should see a .zip file download. Next, open up `Documents\My Games\Terraria\ModLoader\Mod Sources` on Windows or `~/.local/share/Terraria/ModLoader/Mod Sources` on linux. If you do not have the Mod Sources folder, make a folder of that name. Next, we will take the folder contained within the .zip file we just downloaded and place it in the Mod Sources folder.
+Click the `Generate Mod Skeleton` button and you should see a .zip file download. Next, open up `/home/$USER/.local/share/Terraria/ModLoader/Mod Sources`. If you do not have the Mod Sources folder, make a folder of that name. Next, we will take the folder contained within the .zip file we just downloaded and place it in the Mod Sources folder.
 
 ![](http://i.imgur.com/0zH7w65.png)
 
-You should now have a `Documents\My Games\Terraria\ModLoader\Mod Sources\TutorialMod\` folder. If you end up with a `Documents\My Games\Terraria\ModLoader\Mod Sources\TutorialMod\TutorialMod\` folder, you did it wrong. Make sure to move the folder. If you use an unzipping program to unzip, you might end up with duplicate folders.    
+You should now have a `/home/$USER/.local/share/Terraria/ModLoader/Mod Sources\TutorialMod\` folder. If you end up with a `/home/$USER/.local/share/Terraria/ModLoader/ Sources\TutorialMod\TutorialMod\` folder, you did it wrong. Make sure to move the folder. If you use an unzipping program to unzip, you might end up with duplicate folders.    
 
 ### Mod Skeleton Contents
 The Skeleton contains 7 files. Here is an explanation of each:    
