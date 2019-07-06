@@ -3,7 +3,9 @@ This guide will get you familiar with tModLoader modding and will help you make 
 Please read and follow [Basic Prerequisites](https://github.com/tModLoader/tModLoader/wiki/Basic-Prerequisites) first so you have access to a capable text editor.
 
 # Your First Mod
-To start, we will make a very simple mod to get you familiar with how mods are created for tModLoader. To begin, please visit the [Mod Skeleton Generator](http://javid.ddns.net/tModLoader/generator/ModSkeletonGenerator.html) and fill out the input boxes. We will be using `TutorialMod` in this tutorial.
+To start, we will make a very simple mod to get you familiar with how mods are created for tModLoader. To begin, please visit the [Mod Skeleton Generator](http://javid.ddns.net/tModLoader/generator/ModSkeletonGenerator.html) and fill out the input boxes. 
+
+We will be using `TutorialMod` name in this tutorial.
 
 **If you are on 0.11 or higher**, you can do this in game by visiting the `Mod Sources->Create Mod menu`. This generator does not include an example sword item, so you may want to copy that file from the online mod skeleton generator results.
 
