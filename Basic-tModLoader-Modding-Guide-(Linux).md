@@ -38,7 +38,14 @@ The Skeleton contains 7 files. Here is an explanation of each:
 6. **Items/[ItemName].cs** - A simple Sword item. Use this as an example as you learn to make additional ModItem classes.  
 7. **Items/[ItemName].png** - The corresponding sprite.  
 
-## Learn how to Build the Mod
+### Prerequisites for linux
+tModLoader depends on `Mono 5.20+` and `.NET 4.5` which can be installed as follows:
+- Debian Buster GNU/Linux -- `apt install mono-complete` 
+  - 07.07.2019 - Only 5.18 is available
+- Gentoo Linux -- `emerge dev-lang/mono`
+- Exherbo Linux -- `cave resolve 'dev-lang/mono' -x`
+
+### Learn how to Build the Mod
 We now have a ready-made mod ready to be built. Start up tModLoader and click on the Mod Sources menu item. Now click the build and reload button.
 
 ![](http://i.imgur.com/jbCpSYc.png)
