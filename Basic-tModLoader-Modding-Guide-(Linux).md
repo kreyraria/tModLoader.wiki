@@ -40,8 +40,7 @@ The Skeleton contains 7 files. Here is an explanation of each:
 
 ### Prerequisites for linux
 tModLoader depends on `Mono 5.20+` and `.NET 4.5` which can be installed as follows:
-- Debian Buster GNU/Linux -- `apt install mono-complete` 
-  - 07.07.2019 - Only 5.18 is available
+- Debian Buster GNU/Linux -- `apt install mono-devel` (upstream repository for stable version is required)
 - Gentoo Linux -- `emerge dev-lang/mono`
 - Exherbo Linux -- `cave resolve 'dev-lang/mono' -x`
 
